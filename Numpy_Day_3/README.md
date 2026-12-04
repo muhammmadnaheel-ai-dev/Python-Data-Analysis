@@ -170,18 +170,6 @@ The following advanced practice questions were completed to improve practical un
 6. Missing Values and File Handling
 7. Student Dataset Analyzer
 
-## Mini Project – Student Dataset Analyzer
-
-Created a Student Dataset Analyzer using NumPy.
-
-**Features:**
-- Created a structured array of 10 students.
-- Stored student names, ages, marks, and attendance.
-- Filtered students with marks greater than 80.
-- Calculated average marks.
-- Identified and handled missing values.
-- Used masked arrays to exclude invalid marks.
-
 ## Learning Outcomes
 
 After completing Day 3, I can:
