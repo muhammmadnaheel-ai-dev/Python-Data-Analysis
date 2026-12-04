@@ -87,16 +87,7 @@ The goal is to understand how NumPy arrays work and how to create, access, and m
 8. Work with 3D arrays.
 9. Practise reshape, resize and transpose operations.
 
-## Mini Project – Student Marks Calculator
 
-**Objective:** Build a simple marks calculator using NumPy.
-
-Features:
-- Store 10 students' marks in a NumPy array.
-- Calculate average marks.
-- Find maximum and minimum marks.
-- Filter passed students (marks >= 50).
-- Sort marks in ascending order.
 
 ## Repository Structure
 
